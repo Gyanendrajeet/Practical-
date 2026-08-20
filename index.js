@@ -13,7 +13,7 @@ app.post('/signup', (req,res) =>{
 
 })
 
-app.get('/login', (req,res) =>{
+app.post('/login', (req,res) =>{
     res.send("you are logged in successfully")
 
 })
@@ -29,12 +29,12 @@ app.get('/student', (req,res) =>{
 
 })
 
-app.get('/updatestudent', (req,res) =>{
+app.patch('/updatestudent', (req,res) =>{
     res.send("student details updated successfully")
 
 })
 
-app.get('/deletestudent', (req,res) =>{
+app.delete('/deletestudent', (req,res) =>{
     res.send("Student Deleted")
 
 })
